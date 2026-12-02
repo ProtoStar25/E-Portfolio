@@ -22,6 +22,7 @@
                 <li><a href="index.html#skills" class="nav-link">Skills</a></li>
                 <li><a href="index.html#projects" class="nav-link">Projects</a></li>
                 <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="Sheikh_Muhtasim_Rawan_CV.pdf" class="nav-link" target="_blank" rel="noopener">CV</a></li>
             </ul>
 
             <div class="nav-actions">
@@ -48,11 +49,12 @@
                     <h2>I code in <span id="typing-text"></span></h2>
                     <p class="hero-description">
                         I am a Computer Science student at AIUB who enjoys problem solving and competitive programming.
-                        I have built course projects in Java, C#, and PHP, and I am learning more every semester.
+                        I am building a bilingual AI meeting assistant for a client, and I have built course projects in Java, C#, and PHP.
                     </p>
 
                     <div class="hero-buttons">
                         <a href="#projects" class="btn primary-btn">View My Projects</a>
+                        <a href="Sheikh_Muhtasim_Rawan_CV.pdf" class="btn secondary-btn" target="_blank" rel="noopener">View My CV</a>
                     </div>
 
                     <div class="developer-stats">
@@ -113,8 +115,10 @@ int main()
                     <p>
                         I am studying for a B.Sc. in Computer Science at American International University-Bangladesh (AIUB),
                         expected to graduate in December 2027. I spend much of my free time on competitive programming on
-                        Codeforces and CodeChef. In my courses I have built small projects in Java, C#, and PHP, and learned
-                        SQL and PL/SQL. I am looking for an internship where I can learn from real-world projects.
+                        Codeforces and CodeChef. I am the sole developer of a Bangla/English AI meeting assistant that is in
+                        production with an executive client, built with Next.js, TypeScript, and Supabase. In my courses I have
+                        built projects in Java, C#, and PHP, and learned SQL and PL/SQL. I am looking for an internship where I
+                        can keep learning from real-world projects.
                     </p>
 
                     <div class="info-grid">
@@ -201,7 +205,7 @@ int main()
                         </div>
 
                         <div class="skill-box">
-                            <div class="skill-info"><span>SQL &amp; PL/SQL</span><span>Course level</span></div>
+                            <div class="skill-info"><span>SQL, PL/SQL &amp; SQL Server</span><span>Course level</span></div>
                             <div class="progress-bar"><div class="progress" data-width="60"></div></div>
                         </div>
 
@@ -218,15 +222,24 @@ int main()
                     <span>Java</span>
                     <span>C#</span>
                     <span>JavaScript</span>
+                    <span>TypeScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>Tailwind CSS</span>
                     <span>PHP</span>
                     <span>Python</span>
                     <span>HTML</span>
                     <span>CSS</span>
                     <span>SQL</span>
                     <span>PL/SQL</span>
+                    <span>SQL Server</span>
+                    <span>PostgreSQL</span>
+                    <span>Supabase</span>
                     <span>OOP</span>
                     <span>Git</span>
                     <span>GitHub</span>
+                    <span>Docker</span>
+                    <span>Vitest</span>
                 </div>
             </div>
         </section>
@@ -234,8 +247,8 @@ int main()
         <section class="section projects-section" id="projects">
             <div class="container">
                 <div class="section-header reveal">
-                    <h2 class="section-title">Academic Projects</h2>
-                    <p class="section-intro">Projects I built for my university courses, plus my competitive programming profiles.</p>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-intro">A production web app I am building for a client, my university course projects, and my competitive programming profiles.</p>
                 </div>
 
                 <div class="filter-buttons reveal">
@@ -247,13 +260,24 @@ int main()
                 </div>
 
                 <div class="projects-grid">
+                    <article class="project-card reveal" data-category="web">
+                        <div class="project-image">AI</div>
+                        <div class="project-content">
+                            <span>Sole Developer · Nov 2026 – Present</span>
+                            <h3>AI Meeting Assistant (Bangla/English)</h3>
+                            <p>In production with an executive client. Records meetings, transcribes Bangla and English speech, and writes meeting minutes, checking every decision and task against a quoted line of the transcript. Runs in a resumable background pipeline and costs about US$1.10 per hour of audio.</p>
+                            <div class="project-tags"><small>Next.js</small><small>React</small><small>TypeScript</small><small>Supabase</small><small>Claude API</small><small>Docker</small></div>
+                            <a href="#contact">Ask Me About It →</a>
+                        </div>
+                    </article>
+
                     <article class="project-card reveal" data-category="java">
                         <div class="project-image">Java</div>
                         <div class="project-content">
                             <span>OOP-1 Course Project</span>
                             <h3>Course Management System</h3>
-                            <p>Basic course management application built in Java using classes, inheritance, and encapsulation.</p>
-                            <div class="project-tags"><small>Java</small><small>OOP</small></div>
+                            <p>4-member team project with a Java GUI: students register, log in, pick courses by department, and pay by bKash or card to enroll. I built the login, admin login, and department and course selection pages.</p>
+                            <div class="project-tags"><small>Java</small><small>GUI</small><small>File I/O</small></div>
                             <a href="#contact">Ask Me About It →</a>
                         </div>
                     </article>
@@ -263,8 +287,8 @@ int main()
                         <div class="project-content">
                             <span>OOP-2 Course Project</span>
                             <h3>Gym Management System</h3>
-                            <p>Basic gym management application built in C# using object-oriented design.</p>
-                            <div class="project-tags"><small>C#</small><small>OOP</small></div>
+                            <p>Team desktop app with Admin, Trainer, and Member roles: memberships, expiry tracking, trainer hiring, and payments, with data stored in SQL Server.</p>
+                            <div class="project-tags"><small>C#</small><small>WinForms</small><small>SQL Server</small></div>
                             <a href="#contact">Ask Me About It →</a>
                         </div>
                     </article>
@@ -274,7 +298,7 @@ int main()
                         <div class="project-content">
                             <span>Web Technology Course Project</span>
                             <h3>KaajKoro</h3>
-                            <p>Student freelancing and skill-sharing platform with Student, Client, and Admin roles: job posting, proposals, skill exchange, and ratings. Built with AI assistance (Claude).</p>
+                            <p>Student freelancing and skill-sharing platform with Student, Client, and Admin roles: job posting, proposals, skill exchange, and ratings.</p>
                             <div class="project-tags"><small>PHP</small><small>HTML</small><small>CSS</small><small>JS</small></div>
                             <a href="#contact">Ask Me About It →</a>
                         </div>
@@ -314,7 +338,7 @@ int main()
                         <span>02</span>
                         <div>
                             <h3>OOP with Java and C#</h3>
-                            <p>Classes, inheritance, and encapsulation through the OOP-1 (Java) and OOP-2 (C#) courses.</p>
+                            <p>Team GUI projects in the OOP-1 (Java) and OOP-2 (C# with SQL Server) courses.</p>
                         </div>
                     </div>
                     <div class="timeline-item">
@@ -329,6 +353,13 @@ int main()
                         <div>
                             <h3>Web Technology</h3>
                             <p>HTML, CSS, JavaScript, and PHP through the Web Technology course project.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span>05</span>
+                        <div>
+                            <h3>Production Web App</h3>
+                            <p>Next.js, TypeScript, Supabase, and automated testing while building an AI meeting assistant for a client.</p>
                         </div>
                     </div>
                 </div>
@@ -351,6 +382,10 @@ int main()
                     <div class="contact-card">
                         <strong>Phone</strong>
                         <span>+8801821814671</span>
+                    </div>
+                    <div class="contact-card">
+                        <strong>LinkedIn</strong>
+                        <span><a href="https://www.linkedin.com/in/sheikh-muhtasim-rawan-1a092a266/" target="_blank" rel="noopener">sheikh-muhtasim-rawan</a></span>
                     </div>
                     <div class="contact-card">
                         <strong>Location</strong>

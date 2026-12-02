@@ -60,7 +60,7 @@ if (backToTop) {
 
 // Typing Text Effect
 const typingText = document.getElementById("typing-text");
-const words = ["C++", "Java", "C#", "JavaScript", "PHP", "SQL"];
+const words = ["C++", "TypeScript", "Next.js", "Java", "C#", "SQL"];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
