@@ -378,7 +378,7 @@ int main()
 
                     <div class="contact-card">
                         <strong>Email</strong>
-                        <span>smrawan2316@gmail.com</span>
+                        <span><a href="mailto:smrawan2316@gmail.com">smrawan2316@gmail.com</a></span>
                     </div>
                     <div class="contact-card">
                         <strong>Phone</strong>
@@ -394,27 +394,28 @@ int main()
                     </div>
                 </div>
 
-                <form class="contact-form reveal" id="contact-form">
+                <form class="contact-form reveal" id="contact-form" name="contact" method="POST" data-netlify="true">
+                    <input type="hidden" name="form-name" value="contact">
                     <div class="input-group">
-                        <input type="text" id="name" required>
+                        <input type="text" id="name" name="name" required>
                         <label for="name">Your Name</label>
                         <small></small>
                     </div>
 
                     <div class="input-group">
-                        <input type="email" id="email" required>
+                        <input type="email" id="email" name="email" required>
                         <label for="email">Your Email</label>
                         <small></small>
                     </div>
 
                     <div class="input-group">
-                        <input type="text" id="subject" required>
+                        <input type="text" id="subject" name="subject" required>
                         <label for="subject">Subject</label>
                         <small></small>
                     </div>
 
                     <div class="input-group">
-                        <textarea id="message" required></textarea>
+                        <textarea id="message" name="message" required></textarea>
                         <label for="message">Your Message</label>
                         <small></small>
                     </div>

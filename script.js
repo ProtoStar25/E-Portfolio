@@ -241,19 +241,31 @@ if (contactForm) {
         }
 
         if (isValid) {
-            // No backend on this static site: hand the message to the visitor's email app.
-            const body = `${message.value.trim()}\n\n${name.value.trim()} (${email.value.trim()})`;
-            window.location.href = `mailto:smrawan2316@gmail.com?subject=${encodeURIComponent(subject.value.trim())}&body=${encodeURIComponent(body)}`;
-            formStatus.textContent = "Opening your email app...";
-            contactForm.reset();
+            // Netlify Forms stores the submission; needs form detection on in the Netlify dashboard.
+            const sendButton = contactForm.querySelector('button[type="submit"]');
+            sendButton.disabled = true;
+            formStatus.textContent = "Sending...";
 
-            document.querySelectorAll(".input-group").forEach(group => {
-                group.classList.remove("success");
-            });
-
-            setTimeout(() => {
-                formStatus.textContent = "";
-            }, 3000);
+            fetch("/", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: new URLSearchParams(new FormData(contactForm)).toString()
+            })
+                .then(response => {
+                    if (!response.ok) throw new Error(response.status);
+                    formStatus.textContent = "Thanks! Your message has been sent.";
+                    contactForm.reset();
+                    document.querySelectorAll(".input-group").forEach(group => {
+                        group.classList.remove("success");
+                    });
+                })
+                .catch(() => {
+                    // Keep what they typed so nothing is lost.
+                    formStatus.textContent = "Sorry, it didn't send. Please email me at smrawan2316@gmail.com.";
+                })
+                .finally(() => {
+                    sendButton.disabled = false;
+                });
         }
     });
 }
