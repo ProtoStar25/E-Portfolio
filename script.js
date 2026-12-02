@@ -60,7 +60,7 @@ if (backToTop) {
 
 // Typing Text Effect
 const typingText = document.getElementById("typing-text");
-const words = ["C#", "ASP.NET Core", "MVC Apps", "Web APIs", "SQL Server"];
+const words = ["C++", "Java", "C#", "JavaScript", "PHP", "SQL"];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -241,7 +241,10 @@ if (contactForm) {
         }
 
         if (isValid) {
-            formStatus.textContent = "Message sent successfully!";
+            // No backend on this static site: hand the message to the visitor's email app.
+            const body = `${message.value.trim()}\n\n${name.value.trim()} (${email.value.trim()})`;
+            window.location.href = `mailto:smrawan2316@gmail.com?subject=${encodeURIComponent(subject.value.trim())}&body=${encodeURIComponent(body)}`;
+            formStatus.textContent = "Opening your email app...";
             contactForm.reset();
 
             document.querySelectorAll(".input-group").forEach(group => {

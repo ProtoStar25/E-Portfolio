@@ -724,6 +724,10 @@ body.dark .header.scrolled {
     font-weight: 900;
 }
 
+.project-content a + a {
+    margin-left: 14px;
+}
+
 /* Services */
 .service-card,
 .identity-card {
